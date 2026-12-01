@@ -20,18 +20,16 @@ the top-level Apache-2.0 grant:
   (bundled ONNX Runtime binary, ~14.3 MB each). Upstream project is
   Microsoft ONNX Runtime (MIT). Version, source URL, and vendor
   re-distribution clearance are pending — see THIRD_PARTY_NOTICES.md.
-- `tron2_controllers/config/SF_TRON2A/policy/policy.onnx`
-- `tron2_controllers/config/SF_TRON2A/policy/encoder.onnx`
-- `tron2_controllers/config/WF_TRON2A/policy/policy.onnx`
-- `tron2_controllers/config/WF_TRON2A/policy/encoder.onnx`
-  (RL policy / encoder weights; provenance, training data licensing,
-  and public-release approval are pending — see THIRD_PARTY_NOTICES.md).
 
 As of 2026-07-14 all four ROS packages (`tron2_hw`, `tron2_controllers`,
 `robot_common`, `onnxruntime_sdk`) declare `<license>Apache-2.0</license>`
 in `package.xml`, consistent with the top-level LICENSE. The bundled
-ONNX Runtime binary and the RL policy weights above remain under
-separate, unresolved review as noted.
+ONNX Runtime binary above remains under separate, unresolved review as
+noted.
+
+The RL policy / encoder weights under
+`tron2_controllers/config/{SF,WF}_TRON2A/policy/` are released under the
+same Apache License 2.0.
 
 Third-party components, upstream references, and per-artifact
 provenance are listed in THIRD_PARTY_NOTICES.md.

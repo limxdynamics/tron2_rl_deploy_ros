@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- The four ONNX policy / encoder weights are released under Apache-2.0,
+  the same license as the code, matching `tron2_rl_deploy_python`.
+  `NOTICE` and `THIRD_PARTY_NOTICES.md` §3 now say so; the remaining
+  provenance and safety-review items are unchanged.
+
 ### Added
 - Open-source scaffolding: `NOTICE`, `THIRD_PARTY_NOTICES.md`,
   `SECURITY.md`, `CONTRIBUTING.md`, `CHANGELOG.md`.

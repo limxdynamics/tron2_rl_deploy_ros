@@ -79,7 +79,10 @@ Owner action: **SDK lead + legal / OSPO**.
 
 ## 3. RL policy / encoder ONNX weights
 
-Four ONNX files are checked into the tree:
+Four ONNX files are checked into the tree. They are released under the
+Apache License 2.0, the same license as the code (confirmed 2026-12-01,
+and published the same way on Hugging Face as
+`limxdynamics/tron2-rl-locomotion-policies`).
 
 | Path | Size (bytes) | SHA-256 |
 |------|-------------:|---------|
@@ -94,15 +97,13 @@ to the corresponding files in the sibling `tron2-rl-deploy-python` repo
 decision made about these four models must be applied to both repos
 consistently — they are one artifact under two paths.
 
-For **each** of the four files, the model owner must resolve the
-following before a public release:
+For **each** of the four files, the model owner still needs to record
+the following; none of it changes the license above:
 
 - ⚠ TO CONFIRM — training pipeline, commit hash / experiment ID.
 - ⚠ TO CONFIRM — training data provenance and licensing (was any
   third-party motion capture, imitation data, or asset used?).
-- ⚠ TO CONFIRM — public-release approval (may LimX distribute these
-  weights under Apache-2.0, under a separate model licence, or not
-  at all?).
+- ✅ resolved — public release: distributed under Apache-2.0.
 - ⚠ TO CONFIRM — model card: input / output tensor shapes, expected
   observation frame, action bounds, safety envelope, and known
   failure modes.
